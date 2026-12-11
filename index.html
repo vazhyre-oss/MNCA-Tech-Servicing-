@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MNCA | Printer, Computer & Laptop Repair Services</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="nav-container">
+            <div class="brand">
+                <svg class="logo-sm" width="45" height="45" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="100" height="100" rx="12" fill="#000000"/>
+                    <polygon points="18,82 18,38 35,20 53,39 39,55 31,46 31,66 43,66 34,74" fill="#ffffff"/>
+                    <polygon points="39,65 82,18 82,82 64,74 64,53" fill="#ff6b00"/>
+                </svg>
+                <h1>MN<span>CA</span></h1>
+            </div>
+
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#estimator">Estimate</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contact">Book Repair</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <svg class="logo-hero" width="80" height="80" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <rect width="100" height="100" rx="14" fill="#000000" stroke="#333333" stroke-width="2"/>
+                <polygon points="18,82 18,38 35,20 53,39 39,55 31,46 31,66 43,66 34,74" fill="#ffffff"/>
+                <polygon points="39,65 82,18 82,82 64,74 64,53" fill="#ff6b00"/>
+            </svg>
+            <h2>Reliable Printer, Computer & Laptop Repairs</h2>
+            <p>Welcome to <strong>MNCA</strong>! We provide fast, affordable, and trustworthy hardware and software repair services for homes, students, and local offices.</p>
+            <a href="#contact" class="btn">Book a Repair</a>
+            <a href="#services" class="btn btn-outline">View Services</a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About MNCA</h2>
+            <p><strong>MNCA</strong> is a dedicated technical servicing company specializing in troubleshooting, fixing, and maintaining printers, desktop computers, and laptops. Our goal is to keep your essential devices running smoothly without expensive replacement costs.</p>
+
+            <div class="about-boxes">
+                <div class="about-card">
+                    <h3>Fast Diagnosis</h3>
+                    <p>We quickly identify hardware and software faults so you know what needs fixing right away.</p>
+                </div>
+                <div class="about-card">
+                    <h3>Honest Pricing</h3>
+                    <p>Clear repair estimates with no hidden charges before we start working on your device.</p>
+                </div>
+                <div class="about-card">
+                    <h3>Quality Parts</h3>
+                    <p>We use reliable replacement rollers, screens, batteries, and components for lasting repairs.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services">
+            <h2>Our Repair Services</h2>
+            <p>Click a category button below to filter our available servicing options:</p>
+
+            <div class="filter-buttons">
+                <button type="button" class="filter-btn active" data-filter="all">All Services</button>
+                <button type="button" class="filter-btn" data-filter="printer">Printer Repair</button>
+                <button type="button" class="filter-btn" data-filter="computer">Computer Repair</button>
+                <button type="button" class="filter-btn" data-filter="laptop">Laptop Repair</button>
+            </div>
+
+            <div class="services-grid" id="servicesList">
+                <!-- Printer Services -->
+                <div class="service-item" data-category="printer">
+                    <span class="service-tag">PRINTER</span>
+                    <h3>Printhead Cleaning & Ink System Fix</h3>
+                    <p>Fixes faded prints, missing colors, clogged nozzles, and ink pad error resets for inkjet and tank printers.</p>
+                    <span class="price-text">Starts at ₱450</span>
+                </div>
+
+                <div class="service-item" data-category="printer">
+                    <span class="service-tag">PRINTER</span>
+                    <h3>Paper Jam & Roller Replacement</h3>
+                    <p>Repair and replacement of worn pickup rollers, separation pads, and paper feed sensors.</p>
+                    <span class="price-text">Starts at ₱550</span>
+                </div>
+
+                <!-- Computer Services -->
+                <div class="service-item" data-category="computer">
+                    <span class="service-tag">COMPUTER</span>
+                    <h3>No Power & Hardware Troubleshooting</h3>
+                    <p>Diagnostics and replacement for faulty power supplies, RAM sticks, motherboards, and overheating CPUs.</p>
+                    <span class="price-text">Starts at ₱500</span>
+                </div>
+
+                <div class="service-item" data-category="computer">
+                    <span class="service-tag">COMPUTER</span>
+                    <h3>OS Reformat, Virus Removal & SSD Upgrade</h3>
+                    <p>Clean operating system installation, malware cleanup, and speed upgrades with solid-state drives.</p>
+                    <span class="price-text">Starts at ₱600</span>
+                </div>
+
+                <!-- Laptop Services -->
+                <div class="service-item" data-category="laptop">
+                    <span class="service-tag">LAPTOP</span>
+                    <h3>Screen, Keyboard & Battery Replacement</h3>
+                    <p>Replacement of cracked LCD panels, unresponsive keyboards, and worn-out laptop batteries.</p>
+                    <span class="price-text">Starts at ₱700 + Part</span>
+                </div>
+
+                <div class="service-item" data-category="laptop">
+                    <span class="service-tag">LAPTOP</span>
+                    <h3>Laptop Deep Cleaning & Thermal Paste</h3>
+                    <p>Internal dust removal, fan cleaning, and fresh thermal paste application to stop overheating and lag.</p>
+                    <span class="price-text">Starts at ₱500</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Cost Estimator -->
+        <section id="estimator">
+            <h2>Quick Repair Cost Estimator</h2>
+            <p>Select your device and issue below to see an estimated service fee:</p>
+
+            <div class="form-group">
+                <label for="deviceType">1. Choose Device Type:</label>
+                <select id="deviceType">
+                    <option value="450">Printer (Inkjet / Laser / Tank)</option>
+                    <option value="500">Desktop Computer</option>
+                    <option value="600">Laptop</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="issueType">2. Choose Problem Type:</label>
+                <select id="issueType">
+                    <option value="0">Basic Checkup / Cleaning (+₱0)</option>
+                    <option value="200">Software / Driver / OS Reinstall (+₱200)</option>
+                    <option value="350">Hardware Part Replacement Labor (+₱350)</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label class="checkbox-label">
+                    <input type="checkbox" id="urgentService">
+                    Same-Day Rush Priority (+₱250)
+                </label>
+            </div>
+
+            <div class="estimate-result" id="estimateOutput">
+                Estimated Service Cost: ₱450
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq">
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+                <button type="button" class="faq-question">
+                    How long does a typical repair take? <span>+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Basic software fixes, printhead cleanings, and deep cleanings usually finish within the same day (2 to 4 hours). Hardware replacements that require ordering specific parts take 1 to 3 business days.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button type="button" class="faq-question">
+                    Do you offer warranty on your repairs? <span>+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes! All MNCA labor services include a 15-day service warranty, and brand-new replacement parts carry a 30-day warranty.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button type="button" class="faq-question">
+                    Which printer and laptop brands do you fix? <span>+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>We service Epson, Canon, Brother, and HP printers, as well as Dell, HP, Lenovo, Acer, Asus, and custom-built desktop PCs.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Form Section -->
+        <section id="contact">
+            <h2>Book a Repair Appointment</h2>
+            <p>Fill out the form below to schedule your printer, computer, or laptop checkup with MNCA.</p>
+
+            <form id="repairForm">
+                <div class="form-group">
+                    <label for="custName">Full Name:</label>
+                    <input type="text" id="custName" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="custPhone">Contact Number:</label>
+                    <input type="tel" id="custPhone" placeholder="e.g. 0912-345-6789" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="custDevice">Device to Repair:</label>
+                    <select id="custDevice" required>
+                        <option value="">-- Select Device --</option>
+                        <option value="Printer">Printer</option>
+                        <option value="Desktop Computer">Desktop Computer</option>
+                        <option value="Laptop">Laptop</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="custIssue">Describe the Issue:</label>
+                    <textarea id="custIssue" rows="4" placeholder="Example: Epson printer is jamming paper, or laptop won't turn on..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn">Submit Repair Request</button>
+            </form>
+
+            <div id="bookingMessage"></div>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-logo">
+            <svg width="30" height="30" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <rect width="100" height="100" rx="12" fill="#000000"/>
+                <polygon points="18,82 18,38 35,20 53,39 39,55 31,46 31,66 43,66 34,74" fill="#ffffff"/>
+                <polygon points="39,65 82,18 82,82 64,74 64,53" fill="#ff6b00"/>
+            </svg>
+            <strong class="footer-brand">MN<span>CA</span> Servicing Company</strong>
+        </div>
+        <p>Specializing in Printer Repair, Computer Repair, and Laptop Servicing</p>
+        <p>Open Monday - Saturday | 8:00 AM - 6:00 PM | Contact: mnca.repairs@email.com</p>
+        <p class="copyright">© 2026 MNCA. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

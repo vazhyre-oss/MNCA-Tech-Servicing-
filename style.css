@@ -1,0 +1,375 @@
+/* Basic Reset and Simple Font */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #111111;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+a {
+    color: #ff6b00;
+    text-decoration: none;
+}
+
+/* Header and Navigation */
+header {
+    background-color: #000000;
+    border-bottom: 3px solid #ff6b00;
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-container {
+    max-width: 1050px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand h1 {
+    font-size: 26px;
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+
+.brand span {
+    color: #ff6b00;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 15px;
+    padding: 6px 10px;
+    border-radius: 4px;
+    transition: 0.2s;
+}
+
+nav ul li a:hover {
+    background-color: #ff6b00;
+    color: #000000;
+}
+
+/* Main Container */
+.container {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+section {
+    margin-bottom: 50px;
+    padding: 30px;
+    background-color: #1a1a1a;
+    border: 1px solid #333333;
+    border-radius: 6px;
+}
+
+h2 {
+    color: #ff6b00;
+    font-size: 24px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #333333;
+    padding-bottom: 8px;
+}
+
+p {
+    margin-bottom: 15px;
+    color: #dddddd;
+}
+
+/* Hero Banner */
+.hero {
+    background-color: #000000;
+    border: 2px solid #ff6b00;
+    text-align: center;
+    padding: 50px 25px;
+}
+
+.logo-hero {
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    border: none;
+    font-size: 32px;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 0 auto 25px auto;
+    font-size: 16px;
+}
+
+/* Simple Buttons */
+.btn {
+    display: inline-block;
+    background-color: #ff6b00;
+    color: #000000;
+    font-weight: bold;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background-color: #e05e00;
+    color: #ffffff;
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: #ff6b00;
+    border: 2px solid #ff6b00;
+    margin-left: 10px;
+}
+
+.btn-outline:hover {
+    background-color: #ff6b00;
+    color: #000000;
+}
+
+/* About Grid */
+.about-boxes {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.about-card {
+    flex: 1;
+    min-width: 240px;
+    background-color: #111111;
+    border-left: 4px solid #ff6b00;
+    padding: 18px;
+}
+
+.about-card h3 {
+    color: #ff6b00;
+    margin-bottom: 8px;
+    font-size: 18px;
+}
+
+/* Service Filter Buttons */
+.filter-buttons {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    background-color: #111111;
+    color: #ffffff;
+    border: 1px solid #ff6b00;
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background-color: #ff6b00;
+    color: #000000;
+}
+
+/* Service Cards */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.service-item {
+    background-color: #111111;
+    border: 1px solid #333333;
+    padding: 20px;
+    border-radius: 4px;
+}
+
+.service-item:hover {
+    border-color: #ff6b00;
+}
+
+.service-tag {
+    display: inline-block;
+    background-color: #ff6b00;
+    color: #000000;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 3px 8px;
+    border-radius: 3px;
+    margin-bottom: 10px;
+}
+
+.service-item h3 {
+    margin-bottom: 8px;
+    font-size: 19px;
+    color: #ffffff;
+}
+
+.price-text {
+    color: #ff6b00;
+    font-weight: bold;
+    margin-top: 10px;
+    display: block;
+}
+
+/* Forms & Estimator */
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.checkbox-label {
+    font-weight: normal;
+    cursor: pointer;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    background-color: #111111;
+    border: 1px solid #444444;
+    color: #ffffff;
+    border-radius: 4px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #ff6b00;
+}
+
+.estimate-result {
+    margin-top: 15px;
+    padding: 15px;
+    background-color: #111111;
+    border: 1px dashed #ff6b00;
+    font-size: 18px;
+    font-weight: bold;
+    color: #ff6b00;
+}
+
+/* FAQ Accordion */
+.faq-item {
+    background-color: #111111;
+    border: 1px solid #333333;
+    margin-bottom: 10px;
+    border-radius: 4px;
+}
+
+.faq-question {
+    width: 100%;
+    text-align: left;
+    background-color: #111111;
+    color: #ffffff;
+    padding: 15px;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+}
+
+.faq-question:hover {
+    color: #ff6b00;
+}
+
+.faq-answer {
+    display: none;
+    padding: 0 15px 15px 15px;
+    color: #cccccc;
+    border-top: 1px solid #222222;
+}
+
+/* Booking Confirmation Box */
+#bookingMessage {
+    display: none;
+    margin-top: 20px;
+    padding: 18px;
+    background-color: #111111;
+    border: 2px solid #ff6b00;
+    color: #ffffff;
+    border-radius: 4px;
+}
+
+#bookingMessage h3 {
+    color: #ff6b00;
+    margin-bottom: 8px;
+}
+
+/* Footer */
+footer {
+    background-color: #000000;
+    border-top: 3px solid #ff6b00;
+    padding: 30px 20px;
+    text-align: center;
+    color: #aaaaaa;
+    font-size: 14px;
+}
+
+.footer-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.footer-brand {
+    color: #ffffff;
+    font-size: 18px;
+}
+
+.footer-brand span {
+    color: #ff6b00;
+}
+
+.copyright {
+    margin-top: 10px;
+}
